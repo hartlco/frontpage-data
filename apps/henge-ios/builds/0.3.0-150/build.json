@@ -1,0 +1,9 @@
+{
+  "build_number": "150",
+  "date": "2026-11-29T06:09:44Z",
+  "file": "Henge-0.3.0-150.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge spends less time clearing old branches when the translation cache fills during a long macOS session. Frequently emulated memory instructions are decoded once with performance logging enabled. Restarting a Mac inside Henge now starts a fresh interval for CPU and translation rates.\n\nIncludes the Sequoia audio commands from build 149. Try the same Zen browsing, Magic Keyboard scrolling, and Terminal downloads you normally use. Battery life still needs an on-device comparison.",
+  "size": 9229041,
+  "version": "0.3.0"
+}
