@@ -1,0 +1,9 @@
+{
+  "build_number": "153",
+  "date": "2026-11-29T10:03:27Z",
+  "file": "Henge-0.3.0-153.ipa",
+  "min_os_version": "17.0",
+  "notes": "Pause a Mac instead of shutting it down. The session's controls have a pause button beside Shut Down, and the shut-down dialog offers Pause Instead. The Mac is saved where it is and closed, and on the Macs screen Start becomes Resume, which picks it up in a few seconds. While a Mac runs, touch and hold Henge's icon for Pause Mac, for when the controls are hidden. A pause belongs to the build that made it: resume and shut down before installing a newer build, or the Mac starts up fresh as after a power cut. Start Up Fresh Instead throws a pause away.",
+  "size": 9271069,
+  "version": "0.3.0"
+}
