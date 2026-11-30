@@ -1,0 +1,9 @@
+{
+  "build_number": "160",
+  "date": "2026-11-30T14:38:54Z",
+  "file": "Henge-0.3.0-160.ipa",
+  "min_os_version": "17.0",
+  "notes": "Longer battery while macOS does its chores. Henge now reads how important the Mac's current work is (macOS's own QoS for each thread). Background jobs such as Software Update, Spotlight indexing and certificate updates no longer keep the Mac's CPUs on the iPad's performance cores while you aren't using it. Apps and the screen still do, and touching the keyboard, mouse or screen still brings full speed at once. In a lab test this cut power during those jobs by about 30%, with the same work done. The log now shows each Mac process's share of background work and a breakdown of all work by QoS. HV_EFFICIENCY_FG_QOS=0 in henge-env.txt turns this off. A Mac paused in build 159 or earlier won't resume in this build: resume it there and shut it down first.",
+  "size": 9284934,
+  "version": "0.3.0"
+}
