@@ -1,0 +1,9 @@
+{
+  "build_number": "164",
+  "date": "2026-11-30T20:53:21Z",
+  "file": "Henge-0.3.0-164.ipa",
+  "min_os_version": "17.0",
+  "notes": "A little less work per Mac instruction. When a Mac program uses one of three particular CPU registers as an address right after setting it, Henge no longer reloads that register from memory first. In a lab benchmark (JavaScript, Perl, SQLite, gzip and launching programs inside the Mac) this ran about 2% fewer instructions for the same work. Also includes build 163's battery saving for light use (pointer moves alone), now on by default. HV_LIVE_BASE=0 in henge-env.txt turns the new change off. A Mac paused in build 163 or earlier won't resume in this build: resume it there and shut it down first.",
+  "size": 9286085,
+  "version": "0.3.0"
+}
