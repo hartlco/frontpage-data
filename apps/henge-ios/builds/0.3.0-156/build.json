@@ -1,0 +1,9 @@
+{
+  "build_number": "156",
+  "date": "2026-11-30T07:53:02Z",
+  "file": "Henge-0.3.0-156.ipa",
+  "min_os_version": "17.0",
+  "notes": "Lighter uploads. When the Mac sends data, it no longer checksums every packet and cuts large sends into 1.4 KB packets itself in translated code: Henge does both natively, and a large send goes out as one piece that is acknowledged once instead of about 45 times. Uploads, and copies from the Mac into the shared folder, should use clearly less CPU. The log's perf line counts these sends (\"sends checksummed here\", \"of many segments\"). HV_NET_NO_OFFLOAD=1 in henge-env.txt turns this off. A Mac paused in build 155 won't resume in this build: resume it in 155 and shut it down first.",
+  "size": 9278523,
+  "version": "0.3.0"
+}
