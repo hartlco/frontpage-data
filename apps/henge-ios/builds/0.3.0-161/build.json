@@ -1,0 +1,9 @@
+{
+  "build_number": "161",
+  "date": "2026-11-30T15:04:35Z",
+  "file": "Henge-0.3.0-161.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fewer stalls when one task keeps the Mac busy. When nobody touches the Mac, its CPUs move to the iPad's efficiency cores. Henge now notices when a single macOS task (a video decoder, a script in Terminal, a long conversion) runs almost all the time, because then the efficiency cores can't keep up. It brings back full speed until that task quiets down. An idle Mac still runs on the efficiency cores: in a lab test its power was the same as in build 160. The log's efficiency line shows the busiest task's share of a CPU. A Mac paused in build 160 or earlier won't resume in this build: resume it there and shut it down first.",
+  "size": 9285486,
+  "version": "0.3.0"
+}
