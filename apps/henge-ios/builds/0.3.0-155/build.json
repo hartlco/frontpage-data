@@ -1,0 +1,9 @@
+{
+  "build_number": "155",
+  "date": "2026-11-30T06:40:42Z",
+  "file": "Henge-0.3.0-155.ipa",
+  "min_os_version": "17.0",
+  "notes": "Less work on the Mac's idle and timer paths, and a trackpad fix. When a guest CPU's next timer is too close to sleep for, macOS polls for an interrupt in a tight loop (up to 3 million times a second in the last log); each empty poll now waits as briefly as the CPU's own WFE would instead of spinning an iPad core, and a CPU's timer now updates only that CPU's interrupt line. Back from the background, Henge asks iPadOS to lock the pointer to the Mac again, so the trackpad drives the Mac's pointer directly instead of following the iPad's, and takes up the trackpad again whenever the lock changes. The log now records mouse input and which macOS code makes the busiest register accesses: if the trackpad stops moving the Mac's pointer again, the logs say where its motion stopped. HV_ISR_NO_WAIT=1 in henge-env.txt turns off the idle poll change. A Mac paused in build 154 won't resume in this build: resume it in 154 and shut it down first.",
+  "size": 9277239,
+  "version": "0.3.0"
+}
