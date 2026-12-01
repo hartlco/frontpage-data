@@ -1,9 +1,0 @@
-{
-  "build_number": "151",
-  "date": "2026-11-29T07:16:52Z",
-  "file": "Henge-0.3.0-151.ipa",
-  "min_os_version": "17.0",
-  "notes": "macOS's idle loop costs the iPad less CPU. When its next timer is too close to sleep for, macOS polls for that interrupt with WFE. Henge now waits for it in place and shows the timer's interrupt the moment it fires. Before, every idle CPU could spin for up to a millisecond at a time: a submitted M5 log showed 3–5 million polls a second across all six CPUs for nearly two minutes.\n\nIncludes build 150. To compare with the old behaviour, put HV_WFE_LEAVE=1 in Documents/henge-env.txt. Battery life still needs an on-device comparison.",
-  "size": 9229536,
-  "version": "0.3.0"
-}

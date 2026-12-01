@@ -1,9 +1,0 @@
-{
-  "build_number": "144",
-  "date": "2026-11-27T04:44:40Z",
-  "file": "Henge-0.3.0-144.ipa",
-  "min_os_version": "17.0",
-  "notes": "Comparison build for the M5 iPad. For daily trackpad use, build 143 is the better choice based on host testing. Build 144 counted every dispatched block and exception in the six-core test and used 5–36% less CPU in fixed-work tests. After resuming full macOS on an M4, it submitted 19% fewer frames during scrolling and used 9% more modeled process power across four paired comparisons (medians). The dashboard now keeps the block count while paused. Battery runtime on the iPad is unmeasured.",
-  "size": 9211339,
-  "version": "0.3.0"
-}

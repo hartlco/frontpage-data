@@ -12,23 +12,5 @@
       <pubDate>Sun, 01 Nov 2026 13:30:20 +0000</pubDate>
       <enclosure url="https://builds.hartl.co/apps/things-mcp-macos/builds/1.9.1-15/download/MacMCP-1.9.1-15.dmg" length="19322144" type="application/octet-stream"></enclosure>
     </item>
-    <item>
-      <title>Version 1.9.0</title>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Adds read-only iMessage history and search in conversations selected locally. Full Disk Access is required; iMessage starts disabled with no conversations selected and existing tokens keep their permissions. Also includes Chrome tools, dedicated persistent agent profiles, local takeover, an optional Browser Harness engine, and opening the first browser tab. No messages are sent. Universal Apple Silicon/Intel, Developer ID signed and notarized.&lt;/p&gt;</description>
-      <pubDate>Sat, 31 Oct 2026 14:09:14 +0000</pubDate>
-      <enclosure url="https://builds.hartl.co/apps/things-mcp-macos/builds/1.9.0-14/download/MacMCP-1.9.0-14.dmg" length="19321662" type="application/octet-stream"></enclosure>
-    </item>
-    <item>
-      <title>Version 1.4.0</title>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Adds Obsidian vaults with locally selected folders and per-token read/write access. List, search, read, create, replace, append, and trash Markdown notes without a plugin. Revision checks and recoverable prior versions protect editing. Existing tokens and settings retain their permissions; Obsidian starts disabled with no vaults selected. Universal, Developer ID signed and notarized.&lt;/p&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 04:45:20 +0000</pubDate>
-      <enclosure url="https://builds.hartl.co/apps/things-mcp-macos/builds/1.4.0-5/download/MacMCP-1.4.0-5.dmg" length="1761932" type="application/octet-stream"></enclosure>
-    </item>
   </channel>
 </rss>

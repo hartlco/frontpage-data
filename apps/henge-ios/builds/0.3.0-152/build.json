@@ -1,9 +1,0 @@
-{
-  "build_number": "152",
-  "date": "2026-11-29T08:07:38Z",
-  "file": "Henge-0.3.0-152.ipa",
-  "min_os_version": "17.0",
-  "notes": "A slow or stuck audio service on the device no longer freezes the Mac. Starting and stopping the Mac's sound used to run on a guest CPU while holding the device lock, so every other CPU waited until iOS audio answered. Sound now starts on its own. If it hasn't started within three seconds, the Mac's sound plays silently and macOS keeps running.\n\nGuest CPUs are now woken outside the interrupt controller's lock, and only when they are actually asleep. A CPU's own timer interrupt no longer makes its next idle sleep end at once for nothing. This targets the tens of thousands of interrupts a second an idle desktop sends between CPUs on the iPad.\n\nIncludes build 151's idle-loop change. Battery life and the idle desktop still need an on-device comparison.",
-  "size": 9231167,
-  "version": "0.3.0"
-}

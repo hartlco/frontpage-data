@@ -1,9 +1,0 @@
-{
-  "build_number": "149",
-  "date": "2026-11-29T05:04:46Z",
-  "file": "Henge-0.3.0-149.ipa",
-  "min_os_version": "17.0",
-  "notes": "The running Mac’s Details sheet now offers Sequoia audio power saving and restore commands alongside the clipboard and Lighter macOS commands. Both come directly from the installed Henge app and work before clipboard or folder sharing is set up.\n\nTo use either command, open Terminal in the virtual Mac with its keyboard layout set to U.S. In Henge, tap Details (ⓘ) → Sequoia audio, then choose the power saving or restore command. When Henge finishes typing, press Return, enter the guest administrator password if prompted, and restart macOS. Leave Mac audio output on.\n\nIf you already applied the tool from build 148 or GitHub, your setting carries over. The restore button uses the original backup from that tool. This build includes the changes tested in build 148.",
-  "size": 9229083,
-  "version": "0.3.0"
-}

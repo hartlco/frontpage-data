@@ -1,9 +1,0 @@
-{
-  "build_number": "154",
-  "date": "2026-11-29T14:36:54Z",
-  "file": "Henge-0.3.0-154.ipa",
-  "min_os_version": "17.0",
-  "notes": "Less engine work while a Mac sits idle. Each guest CPU keeps its own engine counters instead of sharing one set with the others, an idle CPU sleeps and wakes with a single system call, and switching back to a running app reuses its earlier memory checks. These target the many wakeups and app switches a Mac desktop makes on the iPad even when nothing seems to happen; in Mac lab boots they made no measurable difference. If this build runs worse, HV_WFI_CONDVAR=1 in henge-env.txt brings back the old way of sleeping. A Mac paused in build 153 won't resume in this build: resume it and shut it down before installing.",
-  "size": 9272252,
-  "version": "0.3.0"
-}
