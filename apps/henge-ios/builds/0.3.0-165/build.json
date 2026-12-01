@@ -1,0 +1,9 @@
+{
+  "build_number": "165",
+  "date": "2026-12-01T04:23:44Z",
+  "file": "Henge-0.3.0-165.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge Helper: a menu bar app inside your Mac. It shows the iPad's battery and charging state (orange when the iPad is hot, red when very hot), its temperature, and what the emulation is doing. It syncs the clipboard both ways (text, rich text, links and images), opens the shared folder, turns Lighter macOS and audio power saving on and off, and can pause the Mac; when the iPad gets hot it offers to pause. To install it, or to replace the old clipboard helper: open Terminal on the Mac, then Details › Henge Helper › Type the Set Up Command, and press Return. When macOS asks about local networks and network volumes, choose Allow. It updates itself with Henge from then on. In Details, \"Send iPad Copies to the Mac\" also sends what you copy on the iPad to the Mac; set Paste from Other Apps to Allow for Henge in Settings so iPadOS stops asking. A Mac paused in build 164 or earlier won't resume in this build: resume it there and shut it down first.",
+  "size": 9329030,
+  "version": "0.3.0"
+}
