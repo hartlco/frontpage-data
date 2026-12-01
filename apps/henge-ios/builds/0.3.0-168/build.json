@@ -1,0 +1,9 @@
+{
+  "build_number": "168",
+  "date": "2026-12-01T06:03:19Z",
+  "file": "Henge-0.3.0-168.ipa",
+  "min_os_version": "17.0",
+  "notes": "A test of more address space. This build is signed with extended virtual addressing, which your developer team's profile already allows. It gives Henge more address space (not more memory: that is already at the maximum). The log's \"address space: ... GB can be reserved in one piece\" line shows how much, which decides whether a faster way to reach the Mac kernel's memory is possible (issue #2). With HV_KWINDOW_PROBE=1 in henge-env.txt, the log also gets one \"kwindow probe\" line with this iPad's costs. Nothing else changes; if starting a Mac or JIT misbehaves, go back to build 167. A Mac paused in build 167 or earlier won't resume in this build: resume it there and shut it down first.",
+  "size": 9344105,
+  "version": "0.3.0"
+}
