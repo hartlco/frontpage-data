@@ -1,0 +1,9 @@
+{
+  "build_number": "170",
+  "date": "2026-12-01T15:28:30Z",
+  "file": "Henge-0.3.0-170.ipa",
+  "min_os_version": "17.0",
+  "notes": "Quiet Mac and Remove Downloaded Updates, in Henge Helper's menu (it updates itself). Quiet Mac stops macOS downloading updates by itself: it was pulling a 13 GB macOS 27 upgrade in the background, about half an idle Mac's CPU in the lab. Remove Downloaded Updates shows how much macOS has downloaded and kept, turns on Quiet Mac and restarts the Mac; macOS deletes the downloads as it restarts (lab: 9.9 GB to 0). Henge's disk now passes the Mac's discards through, so space freed in macOS goes back to the iPad; the first start after installing trims the Mac's free space, so it may take a little longer. You can still update macOS by hand: in the lab the download part of 15.8.3 finished in minutes, then preparing took over an hour. A Mac paused in another build may not resume in this one: resume it there and shut it down first.",
+  "size": 9349466,
+  "version": "0.3.0"
+}
