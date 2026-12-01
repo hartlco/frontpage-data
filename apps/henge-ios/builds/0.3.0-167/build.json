@@ -1,0 +1,9 @@
+{
+  "build_number": "167",
+  "date": "2026-12-01T04:49:18Z",
+  "file": "Henge-0.3.0-167.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge Helper's battery to the percent. The Mac's menu bar showed the iPad's battery in 5% steps (85% while the iPad said 83%), because that is all iPadOS's usual battery reading gives. Henge now reads the charge to the percent, as the status bar shows it, and falls back to the 5% steps if that isn't available. The log notes both readings when they change. A Mac paused in build 166 or earlier won't resume in this build: resume it there and shut it down first.",
+  "size": 9341555,
+  "version": "0.3.0"
+}
