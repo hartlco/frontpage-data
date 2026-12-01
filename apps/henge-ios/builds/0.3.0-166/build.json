@@ -1,0 +1,9 @@
+{
+  "build_number": "166",
+  "date": "2026-12-01T04:38:17Z",
+  "file": "Henge-0.3.0-166.ipa",
+  "min_os_version": "17.0",
+  "notes": "Copy on the iPad, paste on the Mac. What you copy in another app now goes to the Mac's clipboard as soon as you come back to Henge, without the paste button (iPadOS asks first unless Settings › Apps › Henge › Paste from Other Apps is set to Allow; Details › Send iPad Copies to the Mac turns it off). Henge Helper's menu in the Mac can now hide or show Henge's floating controls, and \"Hide Controls While Helper Runs\" (also in Details) keeps them hidden while the helper runs; four fingers on the screen still bring them back. The helper updates itself. A Mac paused in build 165 or earlier won't resume in this build: resume it there and shut it down first.",
+  "size": 9339165,
+  "version": "0.3.0"
+}
