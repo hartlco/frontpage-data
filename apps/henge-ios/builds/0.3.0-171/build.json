@@ -1,0 +1,9 @@
+{
+  "build_number": "171",
+  "date": "2026-12-02T07:36:30Z",
+  "file": "Henge-0.3.0-171.ipa",
+  "min_os_version": "17.0",
+  "notes": "Build 170 plus one translator change: a jump to code on another 16 KB page now ends in its own branch instead of one shared by all of them, so the CPU can predict each one. In the lab it leaned faster (perl -9%, process spawning -5%, JavaScript -2 to -4%, the rest about the same), within the run-to-run noise, with nothing slower and all outputs correct. To compare, add HV_XJUMP_CALL=0 to henge-env.txt for the old way (the log then says so). A Mac paused in another build may not resume in this one: resume it there and shut it down first.",
+  "size": 9349948,
+  "version": "0.3.0"
+}
