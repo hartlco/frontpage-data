@@ -1,0 +1,9 @@
+{
+  "build_number": "173",
+  "date": "2026-12-03T13:00:58Z",
+  "file": "Henge-0.3.0-173.ipa",
+  "min_os_version": "17.0",
+  "notes": "Build 172 plus two things. Saved GPU pipelines: a few new ones now wait until there are 64 (or the Mac stops or pauses) instead of each quiet spell writing a file of 1 to 13; saved files are kept by count, so the tiny ones would soon have pushed out the big ones from Capture One's launch. Diagnostics: a pause now logs where its time goes (reading guest pages vs compressing, and what iOS did meanwhile: pages decompressed, MB swapped in), since an 8 GB Mac took 14 to 20 s to save; and each log names the guest's macOS kernel, for the next idle wakeup storm. Pause the Mac once in a session to get the new save lines. A Mac paused in another build may not resume in this one: resume it there and shut it down first.",
+  "size": 9351697,
+  "version": "0.3.0"
+}
