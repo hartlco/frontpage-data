@@ -1,0 +1,9 @@
+{
+  "build_number": "172",
+  "date": "2026-12-03T12:25:58Z",
+  "file": "Henge-0.3.0-172.ipa",
+  "min_os_version": "17.0",
+  "notes": "Build 171 plus two fixes for Capture One. Saved GPU pipelines: Henge stopped saving new ones after 32 files, so after the Mac's macOS update every Capture One launch compiled about 5,300 again. The oldest files now make room, and files from another macOS are removed: from the second launch on, they come from the saved files. Code cache: iPadOS compressed translated code that had not run for a while, and the pauses while Henge clears out old code grew to about 100 ms on average and up to 1.5 s. The code region is now kept in memory (the log says \"code region wired\" at start; \"not wired\" means iPadOS refused). To compare, add HV_JIT_WIRE=0 to henge-env.txt. The stats now count page faults during those pauses and add a \"host memory\" line. A Mac paused in another build may not resume in this one: resume it there and shut it down first.",
+  "size": 9350559,
+  "version": "0.3.0"
+}
