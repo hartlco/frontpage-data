@@ -1,0 +1,9 @@
+{
+  "build_number": "177",
+  "date": "2026-12-04T20:53:39Z",
+  "file": "Henge-0.3.0-177.ipa",
+  "min_os_version": "17.0",
+  "notes": "Memory balloon works with macOS: Details → Memory → Take Back 1 GB More hands Mac memory back to the iPad (one way; macOS keeps it until it restarts). Device-tree scan no longer reads all RAM at boot.",
+  "size": 9359284,
+  "version": "0.3.0"
+}
