@@ -1,0 +1,9 @@
+{
+  "build_number": "174",
+  "date": "2026-12-04T11:44:24Z",
+  "file": "Henge-0.3.0-174.ipa",
+  "min_os_version": "17.0",
+  "notes": "Core ML can use the Mac's GPU: about 2 minutes after a cold boot Henge clears the guest's 'running in a VM' flag, so apps like Capture One run AI features (Enhanced Denoise) on the GPU instead of the emulated CPU (7x faster in the lab). Restart the Mac once after installing. HV_HIDE_VMM=0 turns it off. Stats show swap-ins as MB/s.",
+  "size": 9352149,
+  "version": "0.3.0"
+}
