@@ -1,0 +1,9 @@
+{
+  "build_number": "175",
+  "date": "2026-12-04T12:44:07Z",
+  "file": "Henge-0.3.0-175.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge Helper: new menu switch 'Machine Learning on the GPU'. Capture One's Enhanced Denoise uses Core ML's newer engine, which can't use the Mac's GPU in Henge; the switch moves Core ML to its classic engine, which can (5x faster in the lab). Restart the Mac after turning it on, and wait about 2 minutes before opening Capture One.",
+  "size": 9353124,
+  "version": "0.3.0"
+}
