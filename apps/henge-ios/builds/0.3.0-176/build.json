@@ -1,0 +1,9 @@
+{
+  "build_number": "176",
+  "date": "2026-12-04T13:27:04Z",
+  "file": "Henge-0.3.0-176.ipa",
+  "min_os_version": "17.0",
+  "notes": "Machine Learning on the GPU now takes effect one minute after the Mac starts instead of two, so apps opened soon after a cold boot (like Capture One) use the GPU too.",
+  "size": 9353144,
+  "version": "0.3.0"
+}
