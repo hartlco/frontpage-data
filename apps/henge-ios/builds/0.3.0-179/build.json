@@ -1,0 +1,9 @@
+{
+  "build_number": "179",
+  "date": "2026-12-05T10:38:54Z",
+  "file": "Henge-0.3.0-179.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fewer freezes: when the code cache makes room, the Mac no longer stops while iPadOS decompresses Henge's memory.",
+  "size": 9356064,
+  "version": "0.3.0"
+}
