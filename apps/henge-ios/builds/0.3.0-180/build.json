@@ -1,0 +1,9 @@
+{
+  "build_number": "180",
+  "date": "2026-12-05T12:15:52Z",
+  "file": "Henge-0.3.0-180.ipa",
+  "min_os_version": "17.0",
+  "notes": "No more short hangs when the code cache makes room: a background thread reads back its memory ahead of time. The log now shows how much memory is graphics.",
+  "size": 9357404,
+  "version": "0.3.0"
+}
