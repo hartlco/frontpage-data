@@ -1,0 +1,9 @@
+{
+  "build_number": "178",
+  "date": "2026-12-05T09:09:16Z",
+  "file": "Henge-0.3.0-178.ipa",
+  "min_os_version": "17.0",
+  "notes": "Simpler Details: the Take Back memory control is gone. Device-tree scan no longer reads all of the Mac's RAM at boot.",
+  "size": 9354152,
+  "version": "0.3.0"
+}
