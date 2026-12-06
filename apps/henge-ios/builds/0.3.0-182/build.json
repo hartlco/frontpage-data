@@ -1,0 +1,9 @@
+{
+  "build_number": "182",
+  "date": "2026-12-06T20:29:10Z",
+  "file": "Henge-0.3.0-182.ipa",
+  "min_os_version": "17.0",
+  "notes": "Measuring build: the log now shows how often macOS overwrites a page the iPad had compressed or moved to storage (stats line 'whole pages overwritten/s'). Nothing else changes.",
+  "size": 9360797,
+  "version": "0.3.0"
+}
