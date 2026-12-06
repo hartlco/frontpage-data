@@ -1,0 +1,9 @@
+{
+  "build_number": "181",
+  "date": "2026-12-06T12:19:41Z",
+  "file": "Henge-0.3.0-181.ipa",
+  "min_os_version": "17.0",
+  "notes": "Sideways scrolling with a trackpad works: a scroll that goes sideways is sent as two fingers on the Mac's trackpad. The Mac's disk reads no longer fill the iPad's file cache, and the log shows the whole iPad's memory and its pressure level.",
+  "size": 9359018,
+  "version": "0.3.0"
+}
