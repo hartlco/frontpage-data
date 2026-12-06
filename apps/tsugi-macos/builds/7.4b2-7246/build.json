@@ -1,0 +1,9 @@
+{
+  "build_number": "7246",
+  "date": "2026-12-06T19:00:56Z",
+  "file": "Tsugi-7.4b2-7246.dmg",
+  "min_os_version": "15.0",
+  "notes": "Updated to NetNewsWire 7.4b2 with Miniflux sign-in and native timeline thumbnails. Keeps Tsugi’s Social layout and dim-read appearance. Developer ID signed and notarized for Apple silicon and Intel.",
+  "size": 12976762,
+  "version": "7.4b2"
+}
