@@ -1,0 +1,9 @@
+{
+  "build_number": "7246",
+  "date": "2026-12-06T18:59:15Z",
+  "file": "Tsugi.ipa",
+  "min_os_version": "18.0",
+  "notes": "Updated to NetNewsWire 7.4 with Miniflux sign-in and native timeline thumbnails. Keeps Tsugi’s Social layout, dim-read appearance, and Linkding accounts.",
+  "size": 19650966,
+  "version": "7.4"
+}
