@@ -1,0 +1,9 @@
+{
+  "build_number": "186",
+  "date": "2026-12-07T18:17:15Z",
+  "file": "Henge-0.3.0-186.ipa",
+  "min_os_version": "17.0",
+  "notes": "Video diagnostics for Safari: the log now shows what the iPad's media engine answers the Mac (its decoders, frame formats and replies) and names any decoder it refuses, and Henge asks iPadOS for its VP9 decoder, which YouTube in Safari uses. In the lab every codec plays in Safari through the device; this build is to find out why the iPad's doesn't. Includes build 185's hardware video decoding.",
+  "size": 9379995,
+  "version": "0.3.0"
+}
