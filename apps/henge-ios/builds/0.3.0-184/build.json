@@ -1,0 +1,9 @@
+{
+  "build_number": "184",
+  "date": "2026-12-07T13:49:20Z",
+  "file": "Henge-0.3.0-184.ipa",
+  "min_os_version": "17.0",
+  "notes": "The Mac keeps working in the background: leave Henge while the Mac is busy (an export, a denoise) and it carries on with the GPU, shown in the system's progress indicator. It pauses after a minute of quiet, or when you stop it there. Coming back, it just runs on. Needs iPadOS 26 and an M3 or later iPad; otherwise nothing changes.",
+  "size": 9369009,
+  "version": "0.3.0"
+}
