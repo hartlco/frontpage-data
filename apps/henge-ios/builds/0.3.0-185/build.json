@@ -1,0 +1,9 @@
+{
+  "build_number": "185",
+  "date": "2026-12-07T17:27:52Z",
+  "file": "Henge-0.3.0-185.ipa",
+  "min_os_version": "17.0",
+  "notes": "Video plays on the iPad's media engine: the Mac decodes H.264, HEVC, AV1 and ProRes in hardware through Apple's paravirtual video device, so playback in Safari, QuickTime and others takes far less CPU (lab: H.264 3x, HEVC 1.8x faster). If iPadOS doesn't allow it, the Mac decodes in software as before; the log says which. Includes build 184's background work.",
+  "size": 9376337,
+  "version": "0.3.0"
+}
