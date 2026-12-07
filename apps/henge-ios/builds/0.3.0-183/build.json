@@ -1,0 +1,9 @@
+{
+  "build_number": "183",
+  "date": "2026-12-07T09:34:19Z",
+  "file": "Henge-0.3.0-183.ipa",
+  "min_os_version": "17.0",
+  "notes": "Clean build of main: the same as build 181, without build 182's page counting. Nothing else changes.",
+  "size": 9359069,
+  "version": "0.3.0"
+}
