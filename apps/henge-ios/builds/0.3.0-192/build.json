@@ -1,0 +1,9 @@
+{
+  "build_number": "192",
+  "date": "2026-12-08T12:45:34Z",
+  "file": "Henge-0.3.0-192.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fast shared folder: the Mac now mounts the Shared folder by itself as a disk, My Shared Files (in Finder under Locations), instead of reaching it over the virtual network. In the lab it reads about 2.5 times faster (500 MB of RAW files in under a second). Henge Helper makes the Henge folder in your Mac's home folder point to it. Note: a Mac saved by an earlier build starts fresh once after this update (a full boot instead of resuming).",
+  "size": 9404947,
+  "version": "0.3.0"
+}
