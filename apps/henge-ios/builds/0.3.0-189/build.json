@@ -1,0 +1,9 @@
+{
+  "build_number": "189",
+  "date": "2026-12-08T08:48:52Z",
+  "file": "Henge-0.3.0-189.ipa",
+  "min_os_version": "17.0",
+  "notes": "Hardware video for Safari and QuickTime: the iPad lists its video decoders under anonymous names, which the Mac won't use for playback, so videos decoded in software. Henge now shows them to the Mac under the names a Mac uses. In the lab, Safari then plays through the hardware decoder. The log counts video messages by type and records the iPad's full decoder list. Audio Power Saving is retired: it made Safari's video crash and saved no measurable power. Henge Helper offers once to turn it off.",
+  "size": 9384635,
+  "version": "0.3.0"
+}
