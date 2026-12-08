@@ -1,0 +1,9 @@
+{
+  "build_number": "193",
+  "date": "2026-12-08T13:33:05Z",
+  "file": "Henge-0.3.0-193.ipa",
+  "min_os_version": "17.0",
+  "notes": "Share a Folder from Files in Details: folders from an SD card, a drive or other apps appear inside My Shared Files on the Mac. Cards and drives show while connected; swipe left to stop sharing one. Fixed: files added on the iPad now show in folders the Mac has already opened.",
+  "size": 9430652,
+  "version": "0.3.0"
+}
