@@ -1,0 +1,9 @@
+{
+  "build_number": "197",
+  "date": "2026-12-08T19:14:19Z",
+  "file": "Henge-0.3.0-197.ipa",
+  "min_os_version": "17.0",
+  "notes": "The Mac sees the iPad's battery as its own, in the menu bar and Battery settings. When the Mac turns its display off, the iPad shows black and your next touch or pointer move wakes it. Henge Helper shows a plain iPad mark that turns orange or red when the iPad gets hot.",
+  "size": 13215165,
+  "version": "0.3.0"
+}
