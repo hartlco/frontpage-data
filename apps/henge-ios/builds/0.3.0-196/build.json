@@ -1,0 +1,9 @@
+{
+  "build_number": "196",
+  "date": "2026-12-08T15:31:49Z",
+  "file": "Henge-0.3.0-196.ipa",
+  "min_os_version": "17.0",
+  "notes": "Hardware video on the iPad, now with VP9 and AV1: YouTube in the Mac's Safari plays on the iPad's own decoders, as H.264 and HEVC already do since 195.",
+  "size": 13210513,
+  "version": "0.3.0"
+}
