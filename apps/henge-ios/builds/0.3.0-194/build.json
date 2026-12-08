@@ -1,0 +1,9 @@
+{
+  "build_number": "194",
+  "date": "2026-12-08T13:43:35Z",
+  "file": "Henge-0.3.0-194.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for hardware video: at the first Mac start Henge decodes short H.264, HEVC, VP9 and AV1 clips with the iPad's own decoders and logs how fast. Start the Mac once and send the log. Otherwise the same as 193.",
+  "size": 13199791,
+  "version": "0.3.0"
+}
