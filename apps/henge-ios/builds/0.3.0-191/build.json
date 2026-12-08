@@ -1,0 +1,9 @@
+{
+  "build_number": "191",
+  "date": "2026-12-08T10:01:45Z",
+  "file": "Henge-0.3.0-191.ipa",
+  "min_os_version": "17.0",
+  "notes": "No more stall on the first video: the iPad refused to start any of its video decoders for the Mac (H.264, VP9 and AV1 all failed with -12913), and QuickTime's first video waited for that refusal. Henge now tries one decoder start when the Mac starts. If the iPad refuses, the video device is left out and macOS decodes video itself from the first frame, as before build 185. The log also says whether Henge can use the iPad's hardware H.264 decoder directly. Includes builds 189 and 190.",
+  "size": 9388304,
+  "version": "0.3.0"
+}
