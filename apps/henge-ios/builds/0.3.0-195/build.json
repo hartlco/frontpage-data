@@ -1,0 +1,9 @@
+{
+  "build_number": "195",
+  "date": "2026-12-08T14:16:48Z",
+  "file": "Henge-0.3.0-195.ipa",
+  "min_os_version": "17.0",
+  "notes": "Hardware video on the iPad: iPadOS won't start decoders for the Mac, so Henge decodes the Mac's H.264 and HEVC video itself on the iPad's hardware decoders (Safari, QuickTime, YouTube). Still includes the video bench from 194.",
+  "size": 13210563,
+  "version": "0.3.0"
+}
