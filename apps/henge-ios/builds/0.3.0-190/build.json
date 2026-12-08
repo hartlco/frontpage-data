@@ -1,0 +1,9 @@
+{
+  "build_number": "190",
+  "date": "2026-12-08T09:19:11Z",
+  "file": "Henge-0.3.0-190.ipa",
+  "min_os_version": "17.0",
+  "notes": "Hardware video for QuickTime and Safari, second try: the iPad rates its video decoders lower than a Mac does, so macOS kept using its own software H.264 decoder. Henge now gives them a Mac's rating (in the lab, H.264 goes to the host: 154 fps instead of 63). The iPad refuses to start its AV1 decoder, which made Safari try again about 47 times a second while YouTube played. AV1 is now left to the Mac, so YouTube sends VP9 or H.264 instead, and any decoder the iPad refuses to start is dropped the same way. Includes build 189.",
+  "size": 9385700,
+  "version": "0.3.0"
+}
