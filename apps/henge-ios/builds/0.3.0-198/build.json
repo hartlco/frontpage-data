@@ -1,0 +1,9 @@
+{
+  "build_number": "198",
+  "date": "2026-12-09T11:29:24Z",
+  "file": "Henge-0.3.0-198.ipa",
+  "min_os_version": "17.0",
+  "notes": "Shut Down now asks macOS to shut down, as from its Apple menu, instead of cutting power: apps with unsaved changes ask first. With Henge Helper running there is no dialog; without it the Mac shows its own shut down dialog. While the Mac shuts down, a banner on the iPad offers Keep Running and Turn Off Now.",
+  "size": 13236997,
+  "version": "0.3.0"
+}
