@@ -1,0 +1,9 @@
+{
+  "build_number": "201",
+  "date": "2026-12-09T17:59:23Z",
+  "file": "Henge-0.3.0-201.ipa",
+  "min_os_version": "17.0",
+  "notes": "Settings, Keyboard: the Mac Shortcuts (switch apps, quit, Spotlight) can use Option in place of Command instead of Control. Control stays the default.",
+  "size": 13244097,
+  "version": "0.3.0"
+}
