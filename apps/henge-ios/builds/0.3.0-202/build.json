@@ -1,0 +1,9 @@
+{
+  "build_number": "202",
+  "date": "2026-12-09T20:55:54Z",
+  "file": "Henge-0.3.0-202.ipa",
+  "min_os_version": "17.0",
+  "notes": "A paused Mac now survives updates of Henge that leave its virtual hardware as it was (from this build on; a Mac paused in 201 starts from cold once). If it can't resume, the note says why.",
+  "size": 13244453,
+  "version": "0.3.0"
+}
