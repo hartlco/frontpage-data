@@ -1,0 +1,9 @@
+{
+  "build_number": "199",
+  "date": "2026-12-09T14:20:21Z",
+  "file": "Henge-0.3.0-199.ipa",
+  "min_os_version": "17.0",
+  "notes": "The Mac's disk writes now go straight to the iPad's storage instead of through iPadOS's memory, so big writes such as unarchiving no longer pile up in memory while iPadOS is short of it (an unarchive got Henge closed by iPadOS in 198). Also fixes a crash when a Mac stopped within its first minute.",
+  "size": 13238051,
+  "version": "0.3.0"
+}
