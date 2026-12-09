@@ -1,0 +1,9 @@
+{
+  "build_number": "200",
+  "date": "2026-12-09T14:55:15Z",
+  "file": "Henge-0.3.0-200.ipa",
+  "min_os_version": "17.0",
+  "notes": "The shared folder and exporting or importing a Mac now go straight to the iPad's storage too, like the Mac's own disk in 199, so big copies through them no longer fill iPadOS's memory. The Mac keeps its own copy of what it reads from the shared folder, so reading is as fast as before; importing a Mac takes a little longer.",
+  "size": 13238219,
+  "version": "0.3.0"
+}
