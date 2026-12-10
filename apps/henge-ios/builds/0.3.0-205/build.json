@@ -1,0 +1,9 @@
+{
+  "build_number": "205",
+  "date": "2026-12-10T08:50:54Z",
+  "file": "Henge-0.3.0-205.ipa",
+  "min_os_version": "17.0",
+  "notes": "Two-finger scrolling no longer leaps ahead after the Mac stalls: movement while the Mac isn't taking input is dropped instead of saved up. The log now records each scroll (distance, speed, how the fingers lifted) to track down pages that glide away.",
+  "size": 13251309,
+  "version": "0.3.0"
+}
