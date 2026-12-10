@@ -1,9 +1,9 @@
 {
   "build_number": "209",
-  "date": "2026-12-10T16:42:17Z",
+  "date": "2026-12-10T16:45:32Z",
   "file": "Henge-0.3.0-209.ipa",
   "min_os_version": "17.0",
   "notes": "Fixes the boot failure with System Integrity Protection off. The engine no longer uses one macOS build's fixed distance to csr_config: it finds the variable from the kernel's own csr_check, which works on every macOS Henge installs (Ventura 13.6 through macOS 27.2). On 25G83/26B123 the old distance landed in kernel text and stopped the Mac booting; an unknown kernel now leaves SIP on instead of writing to it. The device-tree lp-sip0 write is lab-only. Also says in Settings that the configuration is held in the Mac's memory for that boot. Signed with the usual development certificate.",
-  "size": 13302548,
+  "size": 13302568,
   "version": "0.3.0"
 }
