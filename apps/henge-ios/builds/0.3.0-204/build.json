@@ -1,0 +1,9 @@
+{
+  "build_number": "204",
+  "date": "2026-12-10T08:24:05Z",
+  "file": "Henge-0.3.0-204.ipa",
+  "min_os_version": "17.0",
+  "notes": "Saving the Mac's shaders no longer freezes the screen for up to a second after a boot or an app's first launch. While you scroll, the session log now notes any frame that came late and why, to track down the remaining stutters.",
+  "size": 13247374,
+  "version": "0.3.0"
+}
