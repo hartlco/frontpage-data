@@ -1,0 +1,9 @@
+{
+  "build_number": "207",
+  "date": "2026-12-10T11:22:39Z",
+  "file": "Henge-0.3.0-207.ipa",
+  "min_os_version": "17.0",
+  "notes": "Based on 204 (without 205/206's two-finger scrolling). Capture One recompiles far fewer shaders: a full set of saved shaders now makes room by dropping its smallest file, not its oldest, so the big sets it relies on stay. Depth and stencil textures are now made: WebGL canvases and other Chromium drawing in Helium that used them were skipped before.",
+  "size": 13248206,
+  "version": "0.3.0"
+}
