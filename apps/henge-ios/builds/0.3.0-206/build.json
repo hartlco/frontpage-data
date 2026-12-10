@@ -1,0 +1,9 @@
+{
+  "build_number": "206",
+  "date": "2026-12-10T10:11:18Z",
+  "file": "Henge-0.3.0-206.ipa",
+  "min_os_version": "17.0",
+  "notes": "Two-finger scrolling goes about as far as an iPad page would: a swipe no longer flings the page far down. Fast swipes move the page less while the fingers move, and the glide after the lift is set from how fast the fingers went (none when they slow to a stop). Each scroll's log line says how far the iPad scrolled and what glide was asked for.",
+  "size": 13254549,
+  "version": "0.3.0"
+}
