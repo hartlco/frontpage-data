@@ -1,0 +1,9 @@
+{
+  "build_number": "208",
+  "date": "2026-12-10T15:40:06Z",
+  "file": "Henge-0.3.0-208.ipa",
+  "min_os_version": "17.0",
+  "notes": "Based on 207. Henge Helper can now stop the background work a Mac on Henge spends its idle CPU on: a new Background Services menu turns off (launchctl disable + bootout) the accessory update checks, media analysis, Siri's indexing, the widgets' chronod, the update checks and analytics — each on its own, or all at once, with one password prompt and remembered across restarts. It works with the new System Integrity Protection setting (Settings -\u003e System Integrity Protection: On / Filesystem protections off / Off), which the engine now really applies; Henge Helper shows the state. Also: the Helper menu shows the SIP state on the iPad glyph.",
+  "size": 13224458,
+  "version": "0.3.0"
+}
