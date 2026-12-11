@@ -1,0 +1,9 @@
+{
+  "build_number": "213",
+  "date": "2026-12-11T14:47:23Z",
+  "file": "Henge-0.3.0-213.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build from the network-background-work branch (issue #19). Henge Helper's Background Services menu gains Ads and Promotions: Apple's ads in the App Store, News and Stocks, their attribution, App Store and Apple Music offers, and Tips. Asset Downloads now also stops the aerial wallpaper and screen saver downloads, so if you used Reduce Background Work before, the menu offers it again. The Helper now gives launchctl each service's own launchd name. Henge's log now counts what the Mac sends to and gets from the internet and how often that wakes the iPad's Wi-Fi. Push and iCloud stay on: turning them off made other macOS services loop. Signed with the usual development certificate.",
+  "size": 13270709,
+  "version": "0.3.0"
+}
