@@ -1,0 +1,9 @@
+{
+  "build_number": "211",
+  "date": "2026-12-11T06:26:22Z",
+  "file": "Henge-0.3.0-211.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge Helper sleeps more: the iPad's emulation load and CPU mode, which change every few seconds, no longer wake it. It reads them when you open its menu. It also redraws its menu bar icon only when the temperature or SIP mark changes. In 209-210 those wakes cost the Helper about 0.45% of a CPU at idle, plus a menu bar redraw each time. Lighter macOS now also turns on Reduce Motion and Reduce Transparency when Henge's System Integrity Protection setting is off (with SIP on, macOS refuses it, and the Helper says to set them in System Settings, Accessibility). Log out and back in for them to take effect. Turning Lighter macOS off switches back only the ones it turned on. If Lighter macOS is already on, turn it off and on again once to get them. Signed with the usual development certificate.",
+  "size": 13265070,
+  "version": "0.3.0"
+}
