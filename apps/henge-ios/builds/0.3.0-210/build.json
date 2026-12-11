@@ -1,0 +1,9 @@
+{
+  "build_number": "210",
+  "date": "2026-12-11T05:13:52Z",
+  "file": "Henge-0.3.0-210.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge Helper's Background Services: Update Checks now also turns off SoftwareUpdateNotificationManager. In build 209's log it kept about 2% of a CPU busy for the whole session once softwareupdated was off, the biggest process on an idle Mac. A Mac that had Update Checks off shows the item on again after the Helper updates: click it once to turn the agent off too. Restore Background Services turns everything back on. Reduce Background Work stays available while any item is still on. Signed with the usual development certificate.",
+  "size": 13263316,
+  "version": "0.3.0"
+}
