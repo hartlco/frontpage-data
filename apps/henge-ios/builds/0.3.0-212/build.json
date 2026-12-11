@@ -1,0 +1,9 @@
+{
+  "build_number": "212",
+  "date": "2026-12-11T10:05:47Z",
+  "file": "Henge-0.3.0-212.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge Helper's Background Services menu gets a second round (issue #17), for Macs running with Henge's System Integrity Protection setting off. New items: Spotlight Indexing (Spotlight still finds apps and settings, but not files), Time Machine, Crash Reports and Diagnostics, Asset Downloads (fonts, voices and models macOS fetches on demand), Suggestions and Usage Learning, and Apple Intelligence. Reduce Background Work now turns all of these off with one password prompt, as before. Malware Scans (XProtect) is a separate opt-in item below its own line: Reduce Background Work leaves it alone, and turning it off shows a warning. Restore Background Services turns everything back on, Spotlight indexing included. The Helper finds which of these services this macOS has, so items it doesn't have are hidden. Gatekeeper stays on: macOS 15 and later don't let a script turn it off. If you used Reduce Background Work before, the menu offers it again for the new items. Signed with the usual development certificate.",
+  "size": 13269392,
+  "version": "0.3.0"
+}
