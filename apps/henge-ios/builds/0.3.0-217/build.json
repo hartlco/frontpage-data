@@ -1,0 +1,9 @@
+{
+  "build_number": "217",
+  "date": "2026-12-12T04:57:00Z",
+  "file": "Henge-0.3.0-217.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for #48. In Settings → Sleep, Henge now asks the Mac to sleep after five idle minutes on battery. Plugged in defaults to Never. Henge Helper checks for apps keeping the Mac or its display awake. If the Mac is still awake after a minute, Henge checks again before pausing and saving it. The Mac stays in memory during guest sleep. Allow Local Network access in macOS and check Details → Henge Helper for version 1.3e374e70. The one-minute battery setting is handy for testing.",
+  "size": 13365350,
+  "version": "0.3.0"
+}
