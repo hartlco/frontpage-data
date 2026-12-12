@@ -1,0 +1,9 @@
+{
+  "build_number": "214",
+  "date": "2026-12-12T02:50:43Z",
+  "file": "Henge-0.3.0-214.ipa",
+  "min_os_version": "17.0",
+  "notes": "Guest sleep. pmset sleepnow and the Mac's idle timer now really suspend macOS with PSCI SYSTEM_SUSPEND; a key or touch wakes the same desktop, disk, network and GPU. The guest's CPUs and devices stop and host CPU is near zero; the screen goes black and the iPad can lock (Settings \u003e Sleep). This clears the device-tree sleep-disabled gate and uses the real PSCI ID; the earlier test_sleep_in_vm boot-arg made the kernel skip the suspend. Known: scheduled pmset wake alarms are not armed on this macOS build yet. Details: issue #24.",
+  "size": 13281165,
+  "version": "0.3.0"
+}
