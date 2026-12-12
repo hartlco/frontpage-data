@@ -1,0 +1,9 @@
+{
+  "build_number": "215",
+  "date": "2026-12-12T03:49:55Z",
+  "file": "Henge-0.3.0-215.ipa",
+  "min_os_version": "17.0",
+  "notes": "Upstream sync (8 commits from the original Henge). Faster loops: a loop's exit check now sits in its hot path, on by default (upstream's Mac bench: tight loops about 40% faster, jump-table loops about 12%). Display: the change check reads every byte of a surface, so a frame that changed only part of it is no longer skipped (stale pixels in video and multi-plane surfaces). New and opt-in per Mac: Mac settings \u003e Mac Hardware Identity \u003e Report a Mac identity. The Mac then reports a real model (default Mac Studio, Mac13,1), serial, board serial and network address; with it, Apple Account compatibility (iCloud and App Store sign-in, with Apple's account-ban warning). Off by default: existing Macs keep their identity (serial 1234, VirtualMac2,1). Turning it on changes the model, serial and network address macOS sees, so apps licensed to the Mac (Capture One) may ask to be activated again. Upstream's board-name rewrite panics Sequoia at startup, so it is left out.",
+  "size": 13310705,
+  "version": "0.3.0"
+}
