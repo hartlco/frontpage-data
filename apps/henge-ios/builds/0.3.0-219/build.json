@@ -1,0 +1,9 @@
+{
+  "build_number": "219",
+  "date": "2026-12-12T17:15:55Z",
+  "file": "Henge-0.3.0-219.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for #47 (guest sleep). A key now wakes a sleeping Mac fully instead of letting it fall back asleep. USB no longer resets over and over at boot and after a wake, so boots are faster. A Mac that goes to sleep soon after starting no longer uses CPU while asleep. macOS 13 keeps the right time after a sleep.",
+  "size": 13366615,
+  "version": "0.3.0"
+}
