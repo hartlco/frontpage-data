@@ -1,9 +1,9 @@
 {
   "build_number": "216",
-  "date": "2026-12-12T04:10:59Z",
+  "date": "2026-12-12T04:21:03Z",
   "file": "Henge-0.3.0-216.ipa",
   "min_os_version": "17.0",
   "notes": "Mac identity like the original Henge: every Mac now reports a real Mac (default Mac Studio, Mac13,1) with its own serial, board serial and network address. The per-Mac switch from 215 is gone. Mac settings shows the identity picker and the Apple Account section again, as upstream. Empty serial, board serial and address fields are derived from the Mac's ECID, so they stay the same every start. On first start with this build each existing Mac changes model, serial and network address, so apps licensed to the Mac (Capture One) may ask to be activated again, and a paused Mac starts from cold once. One part of upstream is still left out: its board-name rewrite makes Sequoia restart at startup.",
-  "size": 13301839,
+  "size": 13341742,
   "version": "0.3.0"
 }
