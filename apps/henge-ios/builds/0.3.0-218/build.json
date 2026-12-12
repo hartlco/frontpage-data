@@ -1,0 +1,9 @@
+{
+  "build_number": "218",
+  "date": "2026-12-12T06:32:03Z",
+  "file": "Henge-0.3.0-218.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for #36. A Mac opened from a save (Pause, or Instant Resume) now gets 5 seconds of full speed instead of 90. After that it speeds up for your input or real foreground work, as an idle Mac always has. A cold start is unchanged. To compare with the old behaviour, add HV_EFFICIENCY_RESTORE_GRACE_S=90 to henge-env.txt in Henge's Files folder.",
+  "size": 13365960,
+  "version": "0.3.0"
+}
