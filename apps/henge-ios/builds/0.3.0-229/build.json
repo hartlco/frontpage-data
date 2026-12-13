@@ -1,0 +1,9 @@
+{
+  "build_number": "229",
+  "date": "2026-12-13T18:15:58Z",
+  "file": "Henge-0.3.0-229.ipa",
+  "min_os_version": "17.0",
+  "notes": "Experimental native H.264 and HEVC encoding for the macOS guest (#8, 672b08f). Henge keeps its decoder and offers each encoder only when the iPad reports hardware support. Start macOS from shutdown, record 30 seconds while scrolling, then export a clip in QuickTime. Check playback and audio sync. Leave the guest running for another 30 seconds before sharing both logs. Build 228 is the baseline from main.",
+  "size": 13397161,
+  "version": "0.3.0"
+}
