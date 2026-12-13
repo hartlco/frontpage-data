@@ -1,0 +1,9 @@
+{
+  "build_number": "226",
+  "date": "2026-12-13T15:05:52Z",
+  "file": "Henge-0.3.0-226.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fixes repeat previews in Henge Helper 1.9acdb861 for #51. Open Preview Shared Images… once, then use Run on iPad and Run on Mac to repeat the same selection. Each run displays elapsed time and saves new JPEGs in its own folder. Choose Images… or reopen the menu command to change the selection. For comparison, try iPad → Mac → Mac → iPad with the same photos and share henge.log and henge-native.log.",
+  "size": 13392123,
+  "version": "0.3.0"
+}
