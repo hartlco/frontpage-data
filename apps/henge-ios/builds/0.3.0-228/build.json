@@ -1,0 +1,9 @@
+{
+  "build_number": "228",
+  "date": "2026-12-13T17:55:58Z",
+  "file": "Henge-0.3.0-228.ipa",
+  "min_os_version": "17.0",
+  "notes": "Built from main (06b5868). Shared-folder image previews use the iPad by default. In Henge Helper, use “Use iPad for Previews” to switch back to Mac rendering.",
+  "size": 13392395,
+  "version": "0.3.0"
+}
