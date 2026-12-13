@@ -1,0 +1,9 @@
+{
+  "build_number": "221",
+  "date": "2026-12-13T07:44:59Z",
+  "file": "Henge-0.3.0-221.ipa",
+  "min_os_version": "17.0",
+  "notes": "Try Foreground boost under Settings → Performance. Measure logs frame gaps with the current scheduler. Boost also briefly raises CPU priority when a busy four-CPU Mac misses frames. Shut down and start the Mac after changing modes. The setting is off by default. A Mac test showed no clear speedup, and iPad latency and battery impact still need testing.",
+  "size": 13370162,
+  "version": "0.3.0"
+}
