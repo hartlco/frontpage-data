@@ -1,0 +1,9 @@
+{
+  "build_number": "220",
+  "date": "2026-12-13T06:46:02Z",
+  "file": "Henge-0.3.0-220.ipa",
+  "min_os_version": "17.0",
+  "notes": "If a restore fails, Henge keeps the saved Mac session so you can retry. Starting fresh now asks for confirmation. When macOS goes to sleep, Henge saves a recovery copy even with Instant Resume off. Once the save finishes, you can resume if iPadOS closes Henge. Also fixes a hang when Henge tries to pause in the background after a failed wake.",
+  "size": 13369314,
+  "version": "0.3.0"
+}
