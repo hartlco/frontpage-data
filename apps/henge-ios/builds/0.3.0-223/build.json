@@ -1,0 +1,9 @@
+{
+  "build_number": "223",
+  "date": "2026-12-13T12:16:45Z",
+  "file": "Henge-0.3.0-223.ipa",
+  "min_os_version": "17.0",
+  "notes": "iPad diagnostic build for #53. Profile JIT lookups is on by default in Settings → Performance. It records guest process names and sampled memory lookup counts in the Henge logs. Sampling can affect speed and memory use. Start the Mac, let the desktop settle, then scroll in Safari and Zen and use an editor for about a minute each. Please share henge.log and henge-native.log after testing. No change to JIT execution policy. The foreground Boost experiment is excluded.",
+  "size": 13373648,
+  "version": "0.3.0"
+}
