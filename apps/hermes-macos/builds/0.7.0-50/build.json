@@ -1,0 +1,10 @@
+{
+  "build_number": "50",
+  "date": "2026-12-13T06:42:06Z",
+  "file": "Klaudimero-0.7.0-50.dmg",
+  "min_os_version": "26.0",
+  "notes": "Works with the Hermes 1.0 Webapp (hermes webapp, port 9120) as well as older dashboards. New and existing chats, streaming replies, Stop, Steer, tool approvals, model switching and slash commands follow the gateway's new session contract. Use /reload mcp (the older /reload-mcp still works), /reload skills, or /reload for .env changes. Hermes's spinner text no longer appears as reasoning. Sign in with the Webapp username/password or a session token; run 'hermes sessions adopt' on the server once to continue chats from before the upgrade.",
+  "size": 8727872,
+  "sparkle_signature": "Pf8nQ4MBuST3bTQ8DdfOOr4TqS8sZDKamokgndN4/aR0EWEjnRB1LMSa2lJ59h3xsDwhRGu6QG+93CMaHNafDw==",
+  "version": "0.7.0"
+}

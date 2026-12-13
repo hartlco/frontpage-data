@@ -4,6 +4,15 @@
     <title>Klaudimero for Mac</title>
     <link>https://builds.hartl.co/apps/hermes-macos/appcast.xml</link>
     <item>
+      <title>Version 0.7.0</title>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Works with the Hermes 1.0 Webapp (hermes webapp, port 9120) as well as older dashboards. New and existing chats, streaming replies, Stop, Steer, tool approvals, model switching and slash commands follow the gateway&#39;s new session contract. Use /reload mcp (the older /reload-mcp still works), /reload skills, or /reload for .env changes. Hermes&#39;s spinner text no longer appears as reasoning. Sign in with the Webapp username/password or a session token; run &#39;hermes sessions adopt&#39; on the server once to continue chats from before the upgrade.&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Dec 2026 06:42:06 +0000</pubDate>
+      <enclosure url="https://builds.hartl.co/apps/hermes-macos/builds/0.7.0-50/download/Klaudimero-0.7.0-50.dmg" length="8727872" type="application/octet-stream" sparkle:edSignature="Pf8nQ4MBuST3bTQ8DdfOOr4TqS8sZDKamokgndN4/aR0EWEjnRB1LMSa2lJ59h3xsDwhRGu6QG+93CMaHNafDw=="></enclosure>
+    </item>
+    <item>
       <title>Version 0.6.0</title>
       <sparkle:version>49</sparkle:version>
       <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
