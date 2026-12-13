@@ -1,0 +1,9 @@
+{
+  "build_number": "222",
+  "date": "2026-12-13T08:24:06Z",
+  "file": "Henge-0.3.0-222.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fixes a display deadlock in build 221 that could freeze the Mac and cause iPadOS to close Henge. The fix covers both Measure and Boost in Settings → Performance → Foreground boost. The experiment remains off by default. Boost is available on four-CPU Macs after startup. Other CPU counts collect measurements only when the experiment is enabled.",
+  "size": 13370607,
+  "version": "0.3.0"
+}
