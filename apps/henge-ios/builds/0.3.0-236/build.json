@@ -1,0 +1,9 @@
+{
+  "build_number": "236",
+  "date": "2026-12-14T19:17:37Z",
+  "file": "Henge-0.3.0-236.ipa",
+  "min_os_version": "17.0",
+  "notes": "In the Mac menu bar, open Henge Helper → Recognize Text in Image… to read a shared JPEG, HEIC or PNG. Fast mode uses the iPad when available. Choose accurate recognition for difficult text or Recognize on Mac to compare. Copy Text puts the result on the clipboard.\n\nFor optional image performance tests, add HV_INDEXED_STREAMS=1 and HV_JIT_REFILL=1 on separate lines in Files → On My iPad → Henge → henge-env.txt. Both default to off. Shut down the Mac, fully quit Henge and reopen it after changes. Source ae6c743.",
+  "size": 13579635,
+  "version": "0.3.0"
+}
