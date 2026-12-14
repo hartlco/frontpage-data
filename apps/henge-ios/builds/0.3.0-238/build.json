@@ -1,0 +1,9 @@
+{
+  "build_number": "238",
+  "date": "2026-12-14T20:31:35Z",
+  "file": "Henge-0.3.0-238.ipa",
+  "min_os_version": "17.0",
+  "notes": "Two optimizations are on by default on iPad. Henge can share memory checks during color conversion and reuse a value immediately after reading it. In M5 tests, searching and zooming an illustrated PDF took 7.2% less time. ZIP creation took 1–2% less time. Rendered pixels and extracted files matched. ZIP extraction showed no consistent change.\n\nTry a photo-heavy PDF, Quick Look thumbnails or compressing a folder in Finder. To compare, shut down the Mac, add HV_JIT_GATHER=0 for color or HV_LOAD_FORWARD=0 for compression on its own line in Files → On My iPad → Henge → henge-env.txt, then start the Mac. Remove the line and restart to restore the default. Source dbd56b4+61baca13.",
+  "size": 13580673,
+  "version": "0.3.0"
+}
