@@ -1,0 +1,9 @@
+{
+  "build_number": "241",
+  "date": "2026-12-17T09:36:20Z",
+  "file": "Henge-0.3.0-241.ipa",
+  "min_os_version": "17.0",
+  "notes": "Build 241 is built from main (source 08fb73d), the same source as build 239. It has none of build 240's new Background Services groups or opt-in JIT switches, and Henge Helper returns to the build 239 background-service list. Includes build 239's Lighter macOS animation reductions and JIT fixes.",
+  "size": 13579699,
+  "version": "0.3.0"
+}
