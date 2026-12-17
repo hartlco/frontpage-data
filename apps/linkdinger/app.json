@@ -1,0 +1,8 @@
+{
+  "name": "Linkdinger",
+  "slug": "linkdinger",
+  "platform": "ios",
+  "bundle_id": "co.hartl.linkdinger",
+  "description": "Save links from the share sheet, sync with Linkding, and read articles offline on iPhone and iPad.",
+  "icon": "icon.png"
+}
