@@ -1,0 +1,9 @@
+{
+  "build_number": "240",
+  "date": "2026-12-17T08:33:27Z",
+  "file": "Henge-0.3.0-240.ipa",
+  "min_os_version": "17.0",
+  "notes": "Build 240 adds new Henge Helper Background Services controls for a Mac with System Integrity Protection off:\n- Sleep Notification Delays: turns off wifip2pd and seld to avoid 30-second and multi-second sleep-entry waits.\n- Power Logging (PerfPowerServices): stops the power and battery-history logger that dominated guest CPU in lab login and command windows.\n- Wireless Services (Wi-Fi, Bluetooth): stops airportd and bluetoothd on a virtual Mac that has no Wi-Fi or Bluetooth hardware.\n\nReduce Background Work includes all three; Restore Background Services turns them back on. Also includes opt-in JIT wide-group and compact-fallback switches (off by default) for the upcoming Mac/iPad test. Build 239's Lighter macOS and JIT fixes remain included.",
+  "size": 13580828,
+  "version": "0.3.0"
+}
