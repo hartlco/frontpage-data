@@ -1,0 +1,9 @@
+{
+  "build_number": "3",
+  "date": "2026-12-18T11:40:57Z",
+  "file": "Linkdinger.ipa",
+  "min_os_version": "18.0",
+  "notes": "Bookmark rows are more compact, with up to two lines of description and thumbnails when available. Previews are saved for offline use. The app and Safari share extension now capture page images when saving links.",
+  "size": 658279,
+  "version": "1.0.0"
+}
