@@ -1,0 +1,9 @@
+{
+  "build_number": "248",
+  "date": "2026-12-19T20:11:28Z",
+  "file": "Henge-0.3.0-248.ipa",
+  "min_os_version": "17.0",
+  "notes": "Experimental iPad build. Fixes Firefox closing on helium.computer with GPU rendering enabled. OpenGL continues to run through Metal. Shut down Arch, update Henge in place and start your existing disk. Open Firefox normally. Arch disks created with the GPU-enabled installer (1.0.0-2) get the driver update at boot. No reinstall is needed. To check the fix, choose Henge → Check GPU Acceleration in Arch and look for Packed varying gradient verified twice. Includes the Henge Photos update from build 247.",
+  "size": 19186705,
+  "version": "0.3.0"
+}
