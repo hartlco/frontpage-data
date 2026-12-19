@@ -1,0 +1,9 @@
+{
+  "build_number": "249",
+  "date": "2026-12-19T21:21:35Z",
+  "file": "Henge-0.3.0-249.ipa",
+  "min_os_version": "17.0",
+  "notes": "Experimental iPad build. Arch now follows the Henge window when you rotate, resize or show the keyboard. For sharper text, enable Retina (HiDPI) in Machines → Arch Linux or tap the display icon in the floating controls while running. Standard mode uses less memory and power. The Arch Henge menu shows the resolution and scale. Shut Down Arch Linux now works from that menu. To upgrade from 248, save your work and tap with four fingers for the floating controls. Choose Power → Shut Down Arch Linux and wait for Machines. Update Henge in place and start your existing disk. No Arch reinstall or new installer download is needed.",
+  "size": 19200920,
+  "version": "0.3.0"
+}
