@@ -1,0 +1,9 @@
+{
+  "build_number": "245",
+  "date": "2026-12-19T16:25:53Z",
+  "file": "Henge-0.3.0-245.ipa",
+  "min_os_version": "17.0",
+  "notes": "Experimental Arch Linux display update. Wayland fills the iPad window and follows rotation and the on-screen keyboard. The floating controls hide when the Arch panel appears. Choose Henge → Show Henge Controls or tap with four fingers to bring them back. Drag the handle to move them. Existing Arch guests from builds 243 and 244 get the display update at boot. Keep your installed disk and start Arch as usual. The installer remains a separate download. Tested in iPad Simulator. Physical iPad feedback is welcome.",
+  "size": 13450429,
+  "version": "0.3.0"
+}
