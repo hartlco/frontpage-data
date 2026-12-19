@@ -1,0 +1,8 @@
+{
+  "build_number": "2",
+  "date": "2026-12-19T13:08:04Z",
+  "file": "Henge-Arch-Linux-ARM.zip",
+  "notes": "For Henge build 244 with experimental Metal acceleration for Vulkan, OpenGL and OpenGL ES. Choose Machines → Arch Linux → Download & Install in Henge. To install offline, save the ZIP from https://builds.hartl.co/apps/henge-arch/builds/1.0.0-2/download/Henge-Arch-Linux-ARM.zip and choose Import Installer ZIP in Henge. Keep the ZIP intact. SHA-256 9843038215011703a0e3444853ed6e3ac79765768173fc403200de2e0599b61c",
+  "size": 427701574,
+  "version": "1.0.0"
+}
