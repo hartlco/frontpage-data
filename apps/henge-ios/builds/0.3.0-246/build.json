@@ -1,0 +1,9 @@
+{
+  "build_number": "246",
+  "date": "2026-12-19T17:02:33Z",
+  "file": "Henge-0.3.0-246.ipa",
+  "min_os_version": "17.0",
+  "notes": "Experimental Arch Linux mouse and trackpad update. In full screen, hide the floating controls to capture the pointer. In a window or when capture is unavailable, Arch follows the iPad pointer directly. To keep them aligned even in full screen, tap with four fingers, tap the question mark and choose Follow iPad Pointer. Choose Capture in Full Screen to switch back. Shut down Arch and update Henge in place. Keep your existing disk. The installer remains a separate download. Tested with Arch and iPad Simulator. Physical iPad feedback is welcome.",
+  "size": 13465424,
+  "version": "0.3.0"
+}
