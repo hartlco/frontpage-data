@@ -1,0 +1,8 @@
+{
+  "bundle_id": "",
+  "description": "Optional Arch Linux ARM guest for Henge. Choose Machines → Arch Linux in Henge to download it.",
+  "icon": "",
+  "name": "Henge Arch Linux",
+  "platform": "Linux",
+  "slug": "henge-arch"
+}
