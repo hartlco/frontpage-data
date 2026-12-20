@@ -1,0 +1,9 @@
+{
+  "build_number": "252",
+  "date": "2026-12-20T11:36:15Z",
+  "file": "Henge-0.3.0-252.ipa",
+  "min_os_version": "17.0",
+  "notes": "Experimental iPad build. Save your work, shut down the running guest and update Henge in place. Choose Machines → Omarchy → Download \u0026 Install (1.2 GB from GitHub), or import the matching ZIP. Allow 10 GiB of free space. Enable JIT and select Start Omarchy. Hyprland uses Metal and starts in Retina mode. Click Omarchy beside Henge for the menu. Choose Henge → Shut Down Omarchy to switch machines. Your existing Arch Linux and Mac disks stay separate. Both Linux guests can access Shared.",
+  "size": 19596085,
+  "version": "0.3.0"
+}

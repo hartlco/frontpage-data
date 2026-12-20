@@ -1,9 +1,0 @@
-{
-  "build_number": "250",
-  "date": "2026-12-19T22:07:54Z",
-  "file": "Henge-0.3.0-250.ipa",
-  "min_os_version": "17.0",
-  "notes": "Experimental iPad build. Choose 2–16 GB of memory and 1–4 CPUs under Machines → Arch Linux before starting. The defaults are 2 GB and two CPUs. Arch remembers your choices independently of macOS. Save your work and shut down Arch before updating Henge in place. Your existing Arch disk and installer still work.",
-  "size": 19213053,
-  "version": "0.3.0"
-}
