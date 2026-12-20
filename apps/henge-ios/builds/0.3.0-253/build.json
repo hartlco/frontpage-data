@@ -1,9 +1,0 @@
-{
-  "build_number": "253",
-  "date": "2026-12-20T19:08:33Z",
-  "file": "Henge-0.3.0-253.ipa",
-  "min_os_version": "17.0",
-  "notes": "Save your work, shut down the running guest and update Henge in place. In Omarchy, open the top-left Henge menu and enable Swap Left Alt and Super. Left Option + Space opens the menu. Left Option + Return opens Terminal. Left Command sends Alt. Right Alt (AltGr), right Command and the on-screen keys stay unchanged. Omarchy remembers the setting. No new installer or disk is needed. Arch Linux and macOS keep their current shortcuts.",
-  "size": 19597256,
-  "version": "0.3.0"
-}
