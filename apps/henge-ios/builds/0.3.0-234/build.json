@@ -1,9 +1,0 @@
-{
-  "build_number": "234",
-  "date": "2026-12-14T15:06:50Z",
-  "file": "Henge-0.3.0-234.ipa",
-  "min_os_version": "17.0",
-  "notes": "Removed the experimental “Shorter boosts on battery” switch from Settings and the running Mac’s controls. Typing, clicking and scrolling now use the same three-second CPU boost on battery and while plugged in. Pointer movement and idle behavior are unchanged. If you had the switch enabled, the standard timing applies automatically. Source bc4d5ff.",
-  "size": 13563101,
-  "version": "0.3.0"
-}

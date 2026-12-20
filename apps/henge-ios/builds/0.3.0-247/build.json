@@ -1,9 +1,0 @@
-{
-  "build_number": "247",
-  "date": "2026-12-19T19:41:42Z",
-  "file": "Henge-0.3.0-247.ipa",
-  "min_os_version": "17.0",
-  "notes": "Experimental iPad build for Mac photo imports. Update Henge in place and start your existing Mac. Give Henge Helper a minute to update, then choose Open Photo Import Disk from its menu. In Capture One, select your card or folder under ~/Henge Photos as the source and a folder on the Mac as the destination. This read-only disk supplies file creation dates and leaves originals and EXIF untouched. My Shared Files stays available. Tested in a Mac guest with JPEG, DNG and CR3 files. Capture One itself still needs testing. Arch is unchanged.",
-  "size": 13468930,
-  "version": "0.3.0"
-}

@@ -1,9 +1,0 @@
-{
-  "build_number": "224",
-  "date": "2026-12-13T12:48:32Z",
-  "file": "Henge-0.3.0-224.ipa",
-  "min_os_version": "17.0",
-  "notes": "iPad test build for #53. Parallel JIT lookups is on by default for this build. Eligible macOS app reads fetch page permissions and the address mapping together. The log now separates the first guest frame, Metal submission and presentation after scroll input. For comparison, keep Profile JIT lookups off in Settings → Performance. Try the same Safari scroll and Capture One task with Parallel JIT lookups on, then off. Restart the Mac between runs. Please share henge.log and henge-native.log for each run. No foreground Boost.",
-  "size": 13374612,
-  "version": "0.3.0"
-}

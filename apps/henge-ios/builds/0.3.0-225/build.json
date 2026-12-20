@@ -1,9 +1,0 @@
-{
-  "build_number": "225",
-  "date": "2026-12-13T13:59:10Z",
-  "file": "Henge-0.3.0-225.ipa",
-  "min_os_version": "17.0",
-  "notes": "iPad test build for #51. In macOS, choose Henge Helper → Preview Shared Images… to make up to 16 SDR previews from shared JPEG, HEIC or supported RAW files. Compare the same selection with Render in macOS for comparison checked. Check the on iPad and on Mac counts, then share henge.log and henge-native.log. Each batch goes into a new Henge Previews folder. Originals and Capture One edits and exports stay unchanged. Includes neither foreground Boost nor the experimental JIT lookups.",
-  "size": 13389954,
-  "version": "0.3.0"
-}

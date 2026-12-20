@@ -1,9 +1,0 @@
-{
-  "build_number": "243",
-  "date": "2026-12-19T10:19:37Z",
-  "file": "Henge-0.3.0-243.ipa",
-  "min_os_version": "17.0",
-  "notes": "Experimental Arch Linux ARM with Wayland. In Machines, choose macOS or Arch Linux. The Arch installer is separate. When ready, choose Download \u0026 Install (423 MB) or Import Installer ZIP. Allow 6 GB free and keep Henge open. Enable JIT and start Arch after installation. The Henge menu opens Shared, shows CPU and battery, saves screenshots and converts video. Includes Metal desktop compositing, Firefox, mpv, sound, text clipboard controls and FFmpeg with VideoToolbox for supported 8-bit H.264 and HEVC clips. Hardware encoding requires iPadOS 17.4 or newer. Shut down Arch before switching back to macOS. Also fixes a watchdog crash on slow Mac starts.",
-  "size": 10209760,
-  "version": "0.3.0"
-}

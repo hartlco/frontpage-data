@@ -1,9 +1,0 @@
-{
-  "build_number": "237",
-  "date": "2026-12-14T19:23:40Z",
-  "file": "Henge-0.3.0-237.ipa",
-  "min_os_version": "17.0",
-  "notes": "The vImage channel shuffle and JPEG byte read optimizations are on by default on iPad. No settings file is needed. Shut down the virtual Mac before updating, then install over your existing Henge app.\n\nFor text recognition, open Henge Helper → Recognize Text in Image… in the Mac menu bar. Choose a shared screenshot, JPEG or HEIC. The result shows whether the iPad or Mac processed the image.\n\nTo compare performance, shut down the Mac and add HV_INDEXED_STREAMS=0 and HV_JIT_REFILL=0 on separate lines in Files → On My iPad → Henge → henge-env.txt. Remove those lines to restore the defaults. Start the Mac again after each change. Test source ae6c743+c75885b0.",
-  "size": 13579738,
-  "version": "0.3.0"
-}

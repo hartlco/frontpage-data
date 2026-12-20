@@ -1,9 +1,0 @@
-{
-  "build_number": "242",
-  "date": "2026-12-18T19:06:16Z",
-  "file": "Henge-0.3.0-242.ipa",
-  "min_os_version": "17.0",
-  "notes": "Skips the 900-frame startup video benchmark and removes its clips. In the Mac’s menu bar, choose Henge Helper → Background Services → Save Service Report to check the seven services from the earlier experiment. The report takes two readings ten seconds apart and saves a text file in Shared. It leaves service settings and SIP unchanged.",
-  "size": 9818333,
-  "version": "0.3.0"
-}

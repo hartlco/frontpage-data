@@ -1,9 +1,0 @@
-{
-  "build_number": "230",
-  "date": "2026-12-13T18:38:15Z",
-  "file": "Henge-0.3.0-230.ipa",
-  "min_os_version": "17.0",
-  "notes": "Direct hardware H.264 and HEVC encoding for the macOS guest (#8, d7e0412). Henge tests each codec with a real frame before offering it to the Mac. Start macOS from shutdown, keep the same CPU count as build 229, record 30 seconds while scrolling and repeat the same QuickTime export. Check playback and audio sync. Wait 30 seconds and share both logs.",
-  "size": 13411337,
-  "version": "0.3.0"
-}

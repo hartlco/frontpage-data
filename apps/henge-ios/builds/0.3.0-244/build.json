@@ -1,9 +1,0 @@
-{
-  "build_number": "244",
-  "date": "2026-12-19T13:22:00Z",
-  "file": "Henge-0.3.0-244.ipa",
-  "min_os_version": "17.0",
-  "notes": "Experimental Arch Linux ARM graphics. Vulkan, OpenGL 3.1 and OpenGL ES 3.1 run through Metal. The driver supports a subset of Vulkan 1.3. Choose Machines → Arch Linux → Download \u0026 Install or Import Installer ZIP. The guest is separate. Use the new installer for the GPU drivers. Existing disks are preserved. Inside Arch, choose Henge → Check GPU Acceleration. FFmpeg supports Vulkan filters alongside VideoToolbox decode and encode. mpv uses Vulkan for playback. For unsupported OpenGL apps, try henge-software followed by the command. This is a test build for iPad hardware.",
-  "size": 11674269,
-  "version": "0.3.0"
-}

@@ -1,9 +1,0 @@
-{
-  "build_number": "235",
-  "date": "2026-12-14T15:56:32Z",
-  "file": "Henge-0.3.0-235.ipa",
-  "min_os_version": "17.0",
-  "notes": "Henge now uses the iPad’s zlib for small, verified decompression calls on macOS 15.6.1 and 15.8.3. Other calls continue through macOS. To turn this off, add HV_NATIVE_CALLS=0 to henge-env.txt before starting the Mac. Source 1b4cb33.",
-  "size": 13567517,
-  "version": "0.3.0"
-}

@@ -1,8 +1,0 @@
-{
-  "build_number": "1",
-  "date": "2026-12-19T10:10:48Z",
-  "file": "Henge-Arch-Linux-ARM.zip",
-  "notes": "For Henge build 243. Choose Machines → Arch Linux → Download & Install in Henge. To install offline, save the ZIP from https://builds.hartl.co/apps/henge-arch/builds/1.0.0-1/download/Henge-Arch-Linux-ARM.zip and choose Import Installer ZIP in Henge. Keep the ZIP intact. SHA-256 f0435f3e1b2ef741545046b9f297fac3c90c5e4a0c26488bfb10805adcee3122",
-  "size": 422774761,
-  "version": "1.0.0"
-}

@@ -1,9 +1,0 @@
-{
-  "build_number": "233",
-  "date": "2026-12-14T07:33:29Z",
-  "file": "Henge-0.3.0-233.ipa",
-  "min_os_version": "17.0",
-  "notes": "Henge can now run eligible image adjustments and buffer copies directly on the iPad CPU. This is automatic in the full macOS desktop. Source a076d5b.\n\nTo compare with 232, use the same Mac, memory, CPU count and display settings. In Capture One, warm up the same RAW images, then time three passes switching images at 100% zoom and moving the exposure slider. Check that previews and exports look right. Shut down macOS before updating Henge in place. If anything goes wrong, share henge.log from Henge Settings with the build number and steps.",
-  "size": 13570408,
-  "version": "0.3.0"
-}

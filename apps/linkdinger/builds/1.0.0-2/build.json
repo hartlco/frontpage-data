@@ -1,9 +1,0 @@
-{
-  "build_number": "2",
-  "date": "2026-12-17T17:37:04Z",
-  "file": "Linkdinger.ipa",
-  "min_os_version": "18.0",
-  "notes": "Automatic downloads now default to Unread Only. Choose All Bookmarks in Settings → Offline Reading to download your entire library. Opening a read bookmark downloads it on demand. Existing offline copies are kept.",
-  "size": 609186,
-  "version": "1.0.0"
-}

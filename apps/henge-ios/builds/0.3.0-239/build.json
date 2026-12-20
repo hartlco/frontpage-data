@@ -1,9 +1,0 @@
-{
-  "build_number": "239",
-  "date": "2026-12-16T06:12:44Z",
-  "file": "Henge-0.3.0-239.ipa",
-  "min_os_version": "17.0",
-  "notes": "Lighter macOS now switches the Dock’s Genie effect to Scale and shortens Quick Look closing and Launchpad animations where available. In M5 iPad tests, restoring a window took 257 ms instead of 552 ms. Closing a Finder preview took 117 ms instead of 285 ms.\n\nChoose Lighter macOS in Henge Helper inside your Mac, then log out and back in. Updating alone leaves your settings unchanged. If Lighter macOS is already on, turn it off and on again to apply the new effects. Henge keeps custom animation choices and can undo the new settings.\n\nIncludes JIT correctness fixes and keeps build 238’s color and compression improvements enabled. Source 08fb73d.",
-  "size": 13579615,
-  "version": "0.3.0"
-}

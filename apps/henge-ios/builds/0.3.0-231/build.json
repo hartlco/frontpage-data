@@ -1,9 +1,0 @@
-{
-  "build_number": "231",
-  "date": "2026-12-14T00:39:26Z",
-  "file": "Henge-0.3.0-231.ipa",
-  "min_os_version": "17.0",
-  "notes": "Overnight test build from the 13–14 Dec work, now committed as 23c5bda. Most of this is data safety and resume/battery work; the first device check found no errors in the logs.\n\nFixed: failed disk flushes, GPU readbacks and worker restarts no longer report a clean save or drop the Mac's only RAM copy; interrupted clicks/keys/touches release on pause and restore; app-switch saves are cancellable (slow drive: ~64 s to ~0.5 s before Safari takes input); recovery screen offers Try Again or Save and Close; saves and backups carry integrity checks; import/export keeps the original until the replacement is safe; the first paste after connecting gets the text you just copied; failed video-plane copies are reported instead of showing mixed frames.\n\nAlso: Mac display off can lock the iPad (Settings > Sleep, On Battery default), background export is an explicit JPEG batch instead of time-based progress, saved-session load shows progress and can be cancelled, and scrolling details show real Mac memory pressure/swap.\n\nTest on a disposable Mac: quick app switch during a save, paste 10× including emoji, play H.264 and HEVC video, export 12 JPEGs in the background, sleep/wake the Mac, and export/import a backup twice. Please send Henge diagnostics and the Mac's Console log if anything is off.",
-  "size": 13564756,
-  "version": "0.3.0"
-}
