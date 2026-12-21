@@ -1,9 +1,0 @@
-{
-  "build_number": "254",
-  "date": "2026-12-20T19:41:06Z",
-  "file": "Henge-0.3.0-254.ipa",
-  "min_os_version": "17.0",
-  "notes": "Machines now offers macOS and Omarchy. If you need files from a standalone Arch Linux disk, copy them to Shared before updating. This build leaves that disk untouched but can no longer boot it. Shut down the running guest and update Henge in place. Your Omarchy disk, settings and keyboard swap carry over without another download. Your Mac and its saved session stay in place.",
-  "size": 19402256,
-  "version": "0.3.0"
-}

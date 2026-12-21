@@ -1,0 +1,9 @@
+{
+  "build_number": "255",
+  "date": "2026-12-21T11:07:51Z",
+  "file": "Henge-0.3.0-255.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fixes a Henge crash when ChatGPT Desktop opens after installation in Omarchy. Shut down the guest and update Henge in place. If you already ran the installer, try chatgpt in Terminal first. If the command is missing, choose Omarchy → Install → AI → Desktop → ChatGPT Desktop. Your Omarchy disk and Mac stay in place.",
+  "size": 19402683,
+  "version": "0.3.0"
+}
