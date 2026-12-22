@@ -1,9 +1,0 @@
-{
-  "build_number": "257",
-  "date": "2026-12-22T17:12:48Z",
-  "file": "Henge-0.3.0-257.ipa",
-  "min_os_version": "17.0",
-  "notes": "Fixes a slowdown that could start after a while and stay until macOS was restarted: a refresh timer in macOS's window system got stuck firing without a pause whenever the screen changed. In tests, scrolling a web page on a Mac in that state now uses less than half the processor time. No restart is needed: a paused Mac that already has the problem is cured when it opens. When the fix is active, the log says \"macOS's display timers keep their interval\".",
-  "size": 19408464,
-  "version": "0.3.0"
-}
