@@ -1,0 +1,9 @@
+{
+  "build_number": "256",
+  "date": "2026-12-22T12:10:05Z",
+  "file": "Henge-0.3.0-256.ipa",
+  "min_os_version": "17.0",
+  "notes": "Reopening a Mac after a long pause is much lighter: macOS no longer catches up on every timer it missed. Shut your Mac down and start it once to get this; a Mac paused in an older build still opens as before. After 10 minutes or more, the Mac's clock corrects itself 2 to 3 seconds after it opens, or in about 20 seconds without internet. The log now also names what macOS is doing when interrupts spike.",
+  "size": 19407827,
+  "version": "0.3.0"
+}
