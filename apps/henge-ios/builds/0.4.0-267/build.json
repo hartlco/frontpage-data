@@ -1,0 +1,9 @@
+{
+  "build_number": "267",
+  "date": "2026-12-23T13:42:49Z",
+  "file": "henge-ngx-0.4.0-267.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fixes a freeze that build 266 added: the picture stopped, henge-ngx no longer reacted, and the Mac wasn't saved. Please don't keep using 266. This build removes the 266 change completely; everything else is as in build 265.",
+  "size": 19397069,
+  "version": "0.4.0"
+}
