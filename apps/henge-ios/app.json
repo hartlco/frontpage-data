@@ -2,7 +2,7 @@
   "bundle_id": "co.hartl.henge",
   "description": "",
   "icon": "",
-  "name": "Henge",
+  "name": "henge-ngx",
   "platform": "ios",
   "slug": "henge-ios"
 }

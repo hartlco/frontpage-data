@@ -1,0 +1,9 @@
+{
+  "build_number": "259",
+  "date": "2026-12-23T04:30:34Z",
+  "file": "henge-ngx-0.3.0-259.ipa",
+  "min_os_version": "17.0",
+  "notes": "Henge is now called henge-ngx. Your Macs, paused sessions and the shared folder carry over. The menu bar app in the Mac is now henge-ngx Helper and updates itself; it no longer has Open Photo Import Disk, Preview Shared Images, Recognize Text in Images and Use iPad for Previews. macOS's own dialogs keep saying \"Henge Helper\" until you tap Type the Update Command in Details once and press Return on the Mac.",
+  "size": 19374588,
+  "version": "0.3.0"
+}

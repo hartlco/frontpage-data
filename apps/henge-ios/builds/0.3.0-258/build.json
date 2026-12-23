@@ -1,9 +1,0 @@
-{
-  "build_number": "258",
-  "date": "2026-12-22T20:43:11Z",
-  "file": "Henge-0.3.0-258.ipa",
-  "min_os_version": "17.0",
-  "notes": "Fixes bursts of work in macOS's window system after a pause: when the screen had been still for a few seconds, the next change could keep a processor core busy for seconds and show almost nothing. In tests, scrolling after a pause now starts at once and runs at 60 frames a second, using about a tenth of the energy. It also helps when a visible Terminal prints a line now and then. When the fix is active, the log says \"macOS's WindowServer waits for the next refresh after a pause\".",
-  "size": 19408227,
-  "version": "0.3.0"
-}
