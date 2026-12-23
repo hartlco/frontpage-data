@@ -1,0 +1,9 @@
+{
+  "build_number": "260",
+  "date": "2026-12-23T07:11:20Z",
+  "file": "henge-ngx-0.3.0-260.ipa",
+  "min_os_version": "17.0",
+  "notes": "On iPad, shut down macOS and open your Mac’s Screen settings to try More Space. It gives you a 1408-point-wide desktop at 2×, with smaller text and more room for windows. Retina now fills the screen without a fractional inset when iPadOS Display Zoom is set to More Space. Compare the two modes in full-screen landscape.",
+  "size": 19384222,
+  "version": "0.3.0"
+}
