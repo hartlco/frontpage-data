@@ -1,0 +1,9 @@
+{
+  "build_number": "266",
+  "date": "2026-12-23T13:01:46Z",
+  "file": "henge-ngx-0.4.0-266.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for sharp Mac text with Display Zoom at More Space. After the controls or a message over the Mac are gone, henge-ngx sends the Mac's picture again a few times, so iPadOS can switch back to showing it without rescaling. To test: in full screen, leave the controls showing for 3 seconds, hide them, then watch some text for 10 seconds without touching anything. Repeat while moving the pointer. henge.log now records how long pictures take to reach the screen.",
+  "size": 19408201,
+  "version": "0.4.0"
+}
