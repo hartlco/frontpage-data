@@ -1,0 +1,9 @@
+{
+  "build_number": "262",
+  "date": "2026-12-23T08:42:05Z",
+  "file": "henge-ngx-0.3.0-262.ipa",
+  "min_os_version": "17.0",
+  "notes": "This build aims to prevent a sudden fling when you lift your fingers after scrolling. In Settings → Mouse and Trackpad → Hardware scrolling, choose Two-finger gesture. Try scrolling down a long page, then lift your fingers and check whether the page keeps moving. Tailscale reconnection from build 261 is included.",
+  "size": 19397199,
+  "version": "0.3.0"
+}
