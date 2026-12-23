@@ -1,0 +1,9 @@
+{
+  "build_number": "268",
+  "date": "2026-12-23T14:23:56Z",
+  "file": "henge-ngx-0.4.0-268.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fixes an Omarchy crash when resizing windows: descriptor-set layouts are kept alive until the Vulkan device closes, so reusing a GL context no longer leaves descriptor sets pointing at freed layouts.",
+  "size": 19398128,
+  "version": "0.4.0"
+}
