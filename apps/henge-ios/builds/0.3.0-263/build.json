@@ -1,0 +1,9 @@
+{
+  "build_number": "263",
+  "date": "2026-12-23T08:56:18Z",
+  "file": "henge-ngx-0.3.0-263.ipa",
+  "min_os_version": "17.0",
+  "notes": "Two-finger scrolling now keeps the virtual fingers down during pauses when iPadOS reports an active trackpad gesture. It also preserves stop events when the Mac falls behind. Try scrolling down a page, resting both fingers on the trackpad for a second, then scrolling back up without lifting them.",
+  "size": 19398179,
+  "version": "0.3.0"
+}
