@@ -1,0 +1,9 @@
+{
+  "build_number": "265",
+  "date": "2026-12-23T11:45:54Z",
+  "file": "henge-ngx-0.4.0-265.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for sharper Mac text on iPad. In Retina, full screen, the Mac's picture is now one solid layer with the pointer drawn into it, so iPadOS should be able to show it without rescaling. Hide the floating controls and compare text with Omarchy or build 263. Screenshots can't show the difference, so judge by eye. Also check that the pointer moves smoothly.",
+  "size": 19398914,
+  "version": "0.4.0"
+}
