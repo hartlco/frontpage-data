@@ -1,0 +1,9 @@
+{
+  "build_number": "261",
+  "date": "2026-12-23T08:29:32Z",
+  "file": "henge-ngx-0.3.0-261.ipa",
+  "min_os_version": "17.0",
+  "notes": "Built-in StikJIT can now reconnect Tailscale if it was connected before henge-ngx opened LocalDevVPN. Turn on Settings → JIT → Reconnect Tailscale after JIT. Tap Create Shortcut, name it “Henge Tailscale” exactly, and add the Connect action from Tailscale. After the JIT helper detaches, Shortcuts will briefly open and return to henge-ngx.",
+  "size": 19397090,
+  "version": "0.3.0"
+}
