@@ -1,0 +1,9 @@
+{
+  "build_number": "270",
+  "date": "2026-12-24T10:10:03Z",
+  "file": "henge-ngx-0.4.0-270.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for #62. Fixes a missed timer interrupt that could keep an idle Mac using a full CPU core. With the iPad unplugged, leave Terminal open until the Mac display turns off. Wait three seconds, press Shift, then leave it idle for a minute. Type a few keys and pause the Mac. Save henge.log and henge-native.log before reopening the app. A new “ISR_EL1 spin” entry records any sustained run of pending interrupt reads.",
+  "size": 19400377,
+  "version": "0.4.0"
+}
