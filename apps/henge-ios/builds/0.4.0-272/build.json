@@ -1,0 +1,9 @@
+{
+  "build_number": "272",
+  "date": "2026-12-25T06:06:28Z",
+  "file": "henge-ngx-0.4.0-272.ipa",
+  "min_os_version": "17.0",
+  "notes": "New installations start on Omarchy 4.6.3. Henge now restores its iPad display and Firefox shortcut fixes at startup and after compatible Omarchy updates. If you already updated Linux, shut down Omarchy and install this build over the existing app. Keep your disk and start Omarchy again. To update an older installation, run omarchy update in a terminal. The sparse disk still grows to 64 GiB. Back up important files outside the app before upgrading.",
+  "size": 19410957,
+  "version": "0.4.0"
+}
