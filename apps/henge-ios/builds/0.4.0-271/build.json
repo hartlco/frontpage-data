@@ -1,0 +1,9 @@
+{
+  "build_number": "271",
+  "date": "2026-12-25T05:02:24Z",
+  "file": "henge-ngx-0.4.0-271.ipa",
+  "min_os_version": "17.0",
+  "notes": "Fixes the 10 GiB free space warning that blocked Omarchy updates. Back up important files outside the app, shut down Omarchy and install this build over the existing app. On the next start, Omarchy expands its 8 GiB disk to 64 GiB and keeps your files and settings. The disk uses iPad storage as needed. Earlier builds cannot open the expanded disk.",
+  "size": 19400906,
+  "version": "0.4.0"
+}
