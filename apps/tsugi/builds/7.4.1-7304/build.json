@@ -1,0 +1,9 @@
+{
+  "build_number": "7304",
+  "date": "2026-12-25T04:41:28Z",
+  "file": "Tsugi.ipa",
+  "min_os_version": "18.0",
+  "notes": "Updated to NetNewsWire 7.4.1. Social still shows full posts and wide images, and switching between Social and News now updates row heights throughout the timeline. Removed Linkding integration.",
+  "size": 19472927,
+  "version": "7.4.1"
+}
