@@ -1,0 +1,9 @@
+{
+  "build_number": "274",
+  "date": "2026-12-25T11:24:19Z",
+  "file": "henge-ngx-0.4.0-274.ipa",
+  "min_os_version": "17.0",
+  "notes": "Use Share a Folder from Files on iPad and select the photos directly in My Shared Files on the Mac. The separate photo import command has been removed. On supported macOS Sequoia guests, the regular mount now reports the source file creation date when available and lets apps set it on writable copies. The original photos and embedded capture dates are unchanged. Tested with JPEG, HEIC, TIFF, DNG and CR3 files on macOS 15.6.1. Capture One itself was unavailable for testing.",
+  "size": 19412996,
+  "version": "0.4.0"
+}
