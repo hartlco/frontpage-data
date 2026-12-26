@@ -1,0 +1,9 @@
+{
+  "build_number": "277",
+  "date": "2026-12-26T19:53:12Z",
+  "file": "henge-ngx-0.4.0-277.ipa",
+  "min_os_version": "17.0",
+  "notes": "Build 277 reduces CPU work when Henge translates new ARM64 code. The change is automatic. To compare it with build 275, shut down the virtual Mac before each switch, keep Hot loops (experimental) off in Settings → Performance, and try the same document, PDF and Quick Look previews after login. Time the first pass and the repeat separately. To test Hot loops on either build, change only that switch, start the Mac again, and repeat the same photo export or RGB test. Keep Grouped memory accesses and Superblocks on. Build 275 remains available for comparison.",
+  "size": 19419287,
+  "version": "0.4.0"
+}
