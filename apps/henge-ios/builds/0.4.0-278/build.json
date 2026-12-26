@@ -1,0 +1,9 @@
+{
+  "build_number": "278",
+  "date": "2026-12-26T21:30:48Z",
+  "file": "henge-ngx-0.4.0-278.ipa",
+  "min_os_version": "17.0",
+  "notes": "Hot loops is now on by default. This brings build 275’s ARM64 optimization to the main build and speeds up some tasks, including RGB conversion. Henge keeps a saved Off setting. To change it, open Settings → Performance → Hot loops (experimental), then shut down and restart the virtual Mac. A paused session keeps its previous settings. Build 277’s separate JIT experiment is excluded.",
+  "size": 19416116,
+  "version": "0.4.0"
+}
