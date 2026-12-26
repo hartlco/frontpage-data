@@ -1,0 +1,9 @@
+{
+  "build_number": "275",
+  "date": "2026-12-26T17:46:48Z",
+  "file": "henge-ngx-0.4.0-275.ipa",
+  "min_os_version": "17.0",
+  "notes": "Test build for issue #66. Settings → Performance → Hot loops (experimental) keeps frequently reused ARM64 values in registers. It starts off. Shut down the virtual Mac before changing the switch, then start it again. Keep Grouped memory accesses and Superblocks on for the comparison. Try the same PDF and image export in both modes. The effect varies by workload. Turn Hot loops off and restart the virtual Mac to return to the original behavior.",
+  "size": 19414860,
+  "version": "0.4.0"
+}
