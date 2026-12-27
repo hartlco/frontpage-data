@@ -1,0 +1,9 @@
+{
+  "build_number": "279",
+  "date": "2026-12-27T13:19:53Z",
+  "file": "henge-ngx-0.4.0-279.ipa",
+  "min_os_version": "17.0",
+  "notes": "Settings has a new About section with the app's version, the commit it was built from and a link to the source code. Licenses lists all the software in the app with the full license texts. The emulator is the same as in build 278. henge-ngx Helper updates itself once in the Mac, which can show a “Background Items Added” notification.",
+  "size": 19531478,
+  "version": "0.4.0"
+}
