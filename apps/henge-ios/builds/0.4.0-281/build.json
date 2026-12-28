@@ -1,0 +1,9 @@
+{
+  "build_number": "281",
+  "date": "2026-12-28T21:28:13Z",
+  "file": "henge-ngx-0.4.0-281.ipa",
+  "min_os_version": "17.0",
+  "notes": "Build 281 adds two opt-in performance tests. Baseline keeps both off. TLB filter skips unrelated saved translations when macOS changes memory mappings. The Cold JIT copies option separates fallback code from frequently used code. The disk path is unchanged.\n\nShut down macOS before updating. In Settings → Performance, leave Grouped memory accesses on, choose Performance test → Baseline and tap Copy test kit to Shared. Start the Mac, copy Henge-Trials.zip from My Shared Files to the desktop and unzip it once. Open Run.command and enter 0 for Baseline. Let it finish.\n\nShut down macOS completely between runs. Reuse the same folder and try TLB filter (1), Cold JIT copies (2), then Baseline (0) again. Keep the same Mac, code cache and other settings. The number in Terminal labels the run. Only the Settings picker changes the engine.\n\nPlease return Results.txt and the log from Settings → Log → Share henge.log for each run. Include any freezes or changes in Finder scrolling and typing. If a check fails, keep the error and log, choose Baseline and start the Mac from shutdown.",
+  "size": 19581808,
+  "version": "0.4.0"
+}
