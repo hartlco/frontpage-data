@@ -1,0 +1,9 @@
+{
+  "build_number": "280",
+  "date": "2026-12-28T08:49:55Z",
+  "file": "henge-ngx-0.4.0-280.ipa",
+  "min_os_version": "17.0",
+  "notes": "Compact JIT is on by default in this test build. It shares code for memory accesses and exits so more translations fit in the existing cache. The default cache stays at 512 MB.\n\nIn Settings → Performance, compare Compact JIT (experimental) on and off. Shut down the guest and start it again after changing the switch. Try the same PDF, photo folder and archive, then pause and resume.\n\nUse Settings → Log → Share henge.log. With the switch on, look for HV_COMPACT=1 and jit: compact=on with nonzero shared_mem and shared_exits during boot. With it off, both counts should be zero. Please report any stalls, incorrect output or failed resumes with the log.\n\nBased on hartlco/henge-ngx 6d54aa1057be with selected changes from Leviidev/Henge #260. The source patch is included in the IPA.",
+  "size": 19551363,
+  "version": "0.4.0"
+}
